@@ -1,18 +1,36 @@
-# Mohammadamin Jahani Majd
+# Mohammadamin Jahanimajd
 
-Computer Science graduate and Engineering in Computer Science MSc student in Messina, Italy. My public work focuses on edge AI, computer vision, robotics prototypes, and Python systems. The completed two-UAV thesis is my main research artifact; OmniTradeAI and cuda-digital-twin show software and GPU work. Private Guardrail research is ongoing and pre-submission.
+I build and test software for connected devices. My work at the University of Messina focuses on a practical question. When a robot or sensor reports an alert late, how much time went into computation, communication and waiting in a queue?
 
-## Selected public projects
+I hold a BSc in Computer Science and am pursuing an MSc in Engineering in Computer Science in Messina, Italy.
 
-- **[Two-UAV industrial fire-detection thesis](https://github.com/Aminjahanimajd/Tiered-Edge-AI-Architecture-for-Cooperative-UAV-Based-Industrial-Fire-Detection)** — Completed University of Messina bachelor thesis. Built and measured a Sentinel-Scout prototype with Jetson Nano, VOXL 2, ROS 2, TensorRT FP16, and TensorFlow Lite. The repository documents stationary physical tests and separate flight simulation.
-- **[OmniTrade AI](https://github.com/Aminjahanimajd/OmniTradeAI)** — Team-built event-driven analysis platform using Python, FastAPI, React, TypeScript, PostgreSQL, Redis Streams, and Docker.
-- **[Raspberry Pi Captive Portal](https://github.com/Aminjahanimajd/RPi_Captive_Portal)** — Flask and SQLite web portal with Pi hotspot setup scripts and a two-node Docker demo of federated key-shard exchange. The Docker encrypted-storage component is simulated.
-- **[Battle Arena](https://github.com/Aminjahanimajd/battle-arena)** — Java 17/JavaFX strategy game using Maven and separate domain, engine, infrastructure, and UI controller packages to practice object-oriented design.
-- **[CUDA p-Bit Route Planner](https://github.com/Aminjahanimajd/cuda-digital-twin)** — Educational CuPy/CUDA route-selection demonstration connected to a humanoid simulator. The routes and costs are predefined; this is not a perception or physical-robot deployment.
-- **[Telecom Customer Churn Prediction](https://github.com/Aminjahanimajd/Tele_Customer_Churn)** — Data cleaning and classification comparison using scikit-learn on a disclosed train/test split.
+## Two experiments you can inspect
 
-## Work I am looking for
+### [IoT telemetry and QKD service monitoring](https://github.com/Aminjahanimajd/mqtt_env_monitor/tree/qkd-service-dashboard)
 
-Graduate and junior roles in edge AI, computer vision, research engineering, and Python software development that permit work from Italy.
+I separated the MQTT recorder from the dashboard on a two-board Raspberry Pi 4 testbed. Across 15 trials the recorder matched **627 of 627 messages accepted by the client**. The publisher skipped another 48 scheduled sends during disconnects.
 
-[LinkedIn](https://www.linkedin.com/in/mohammadamin-jahanimajd-481b6033a) · [Email](mailto:mo.jahanimajd@gmail.com)
+In 18 scheduling trials I compared three ways to queue readings and synthetic alarms. With scarce simulated key credits, prioritizing alarms delivered **45 of 45 confirmations within two seconds**, compared with **0 of 45** under FIFO. The trade-off was five fewer samples stored by the cutoff (222 vs. 227 of 240). The boards and network were physical. Key supply was simulated.
+
+[Inspect the measurements and rerun the checks](https://github.com/Aminjahanimajd/mqtt_env_monitor/tree/qkd-service-dashboard/evidence)
+
+### [Cooperative fire detection with two UAVs](https://github.com/Aminjahanimajd/Tiered-Edge-AI-Architecture-for-Cooperative-UAV-Based-Industrial-Fire-Detection)
+
+For my bachelor’s thesis, I built a ROS 2 prototype in which a second drone checks a fire alert with its own camera. Vectorizing the decoder reduced mean pipeline time **from 204.324 to 57.049 ms** in two 50-call runs with synthetic inputs. I tested the hardware on a stationary bench and flight control in simulation.
+
+## More projects
+
+| Project | What you can explore |
+| --- | --- |
+| [Raspberry Pi captive portal](https://github.com/Aminjahanimajd/RPi_Captive_Portal) | Wi-Fi access control with Flask and SQLite, plus a two-node Docker demonstration of XOR key sharing and simulated storage. |
+| [Linux resource monitor](https://github.com/Aminjahanimajd/linux_disk_monitor) | How a PySide6 dashboard compares CPU, memory, temperature and network readings with moving baselines. |
+| [OmniTrade AI](https://github.com/Aminjahanimajd/OmniTradeAI) | A team project tracing financial analysis from source evidence to a report using FastAPI, Redis Streams and React. |
+| [CUDA route planner](https://github.com/Aminjahanimajd/cuda-digital-twin) | A CuPy demonstration that selects among four predefined routes for a simulated robot. |
+| [Battle Arena](https://github.com/Aminjahanimajd/battle-arena) | A JavaFX strategy game with separate game rules, engine and interface layers. |
+| [Telecom churn prediction](https://github.com/Aminjahanimajd/Tele_Customer_Churn) | Comparing scikit-learn classifiers on a documented train/test split. |
+
+## Contact
+
+I’m interested in research and engineering roles in edge computing, robotics and Python systems based in Italy or open to remote work from Italy.
+
+[LinkedIn](https://www.linkedin.com/in/mohammadamin-jahani-majd-481b6033a/) · [Email](mailto:mo.jahanimajd@gmail.com)
